@@ -25,7 +25,7 @@ Terraform atom that creates a human-readable AWS KMS alias (`alias/<label-id>`) 
 
 ```hcl
 module "kms_alias" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
